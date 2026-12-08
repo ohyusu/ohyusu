@@ -1,12 +1,11 @@
 # Hi, I'm Yusu
 
-I build infrastructure for reliable execution, workflow orchestration and decision-making.
+I build embeddable infrastructure for workflows, AI agents, and decisions.
 
-- **CompileFlow** — embeddable process engine and durable execution foundation. [Source](https://github.com/alibaba/compileflow) · [Project website](https://compileflow.github.io/)
-- **Longo** — embeddable AI agent framework and runtime for the JVM. [Source](https://github.com/ohyusu/longo) · [Developer preview](https://github.com/ohyusu/longo/releases)
-- **Decito** — embeddable Java decision engine with optional policy management. Released; source not publicly accessible.
-- **Writing and notes** — engineering trade-offs, execution semantics and software architecture. [Personal website](https://ohyusu.github.io/)
+- **[CompileFlow](https://github.com/alibaba/compileflow)** — a Java process engine with optional versioned deployment and durable execution. [Website & docs (preview)](https://compileflow.github.io/) · [Releases](https://github.com/alibaba/compileflow/releases)
+- **[Longo](https://github.com/ohyusu/longo)** — an embeddable AI agent framework and runtime for the JVM. [Releases](https://github.com/ohyusu/longo/releases) · Developer preview.
+- **[Decito](https://ohyusu.github.io/projects/#decito)** — an embeddable Java decision engine with optional policy management. Released; private repository.
 
-I care about simple interfaces, clear ownership and production-ready systems.
+I care about clear execution semantics, small interfaces, and infrastructure that applications can adopt independently.
 
-[Projects](https://ohyusu.github.io/projects/) · [Writing](https://ohyusu.github.io/posts/) · [RSS](https://ohyusu.github.io/rss.xml)
+[Personal website](https://ohyusu.github.io/) · [Projects](https://ohyusu.github.io/projects/) · [Writing](https://ohyusu.github.io/posts/) · [RSS](https://ohyusu.github.io/rss.xml)
