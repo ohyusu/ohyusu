@@ -8,4 +8,4 @@ I build embeddable infrastructure for workflows, AI agents, and decisions.
 
 I care about clear execution semantics, small interfaces, and infrastructure that applications can adopt independently.
 
-[Personal website](https://ohyusu.github.io/) · [Projects](https://ohyusu.github.io/projects/) · [Writing](https://ohyusu.github.io/posts/) · [RSS](https://ohyusu.github.io/rss.xml)
+[Personal website](https://ohyusu.github.io/) · [Projects](https://ohyusu.github.io/projects/) · [Writing](https://ohyusu.github.io/posts/) · [RSS](https://ohyusu.github.io/rss.xml) · [Email](mailto:yusu1210@126.com)
